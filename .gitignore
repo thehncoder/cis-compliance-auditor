@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+reports/scorecard_LAPTOP-*
+reports/remediate_LAPTOP-*
+.DS_Store

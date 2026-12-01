@@ -1,0 +1,33 @@
+{
+  "hostname": "CORP-APP-WIN01",
+  "platform": "windows",
+  "audited_at": "2026-12-01T16:30:00Z",
+  "results": [
+    {"cis_id": "WIN-1.1.1", "status": "PASS", "observed": "24", "evidence": "net accounts password history"},
+    {"cis_id": "WIN-1.1.2", "status": "PASS", "observed": "90 days", "evidence": "net accounts max password age"},
+    {"cis_id": "WIN-1.1.4", "status": "FAIL", "observed": "8", "evidence": "Minimum password length < 14"},
+    {"cis_id": "WIN-1.2.1", "status": "PASS", "observed": "15 min", "evidence": "net accounts lockout duration"},
+    {"cis_id": "WIN-1.2.2", "status": "FAIL", "observed": "Never", "evidence": "Lockout threshold not configured"},
+    {"cis_id": "WIN-1.2.3", "status": "PASS", "observed": "15 min", "evidence": "net accounts observation window"},
+    {"cis_id": "WIN-2.3.1.1", "status": "PASS", "observed": "Enabled=False", "evidence": "Get-LocalUser Guest"},
+    {"cis_id": "WIN-2.3.10.1", "status": "PASS", "observed": "1", "evidence": "Lsa\\RestrictAnonymousSAM"},
+    {"cis_id": "WIN-2.3.10.2", "status": "FAIL", "observed": "0", "evidence": "Lsa\\RestrictAnonymous"},
+    {"cis_id": "WIN-2.3.11.7", "status": "FAIL", "observed": "3", "evidence": "Lsa\\LmCompatibilityLevel allows NTLMv1"},
+    {"cis_id": "WIN-2.3.17.1", "status": "PASS", "observed": "1", "evidence": "FilterAdministratorToken"},
+    {"cis_id": "WIN-2.3.17.6", "status": "PASS", "observed": "1", "evidence": "EnableLUA"},
+    {"cis_id": "WIN-5.21", "status": "FAIL", "observed": "Status=Running, StartType=Automatic", "evidence": "Spooler service active on app server"},
+    {"cis_id": "WIN-5.27", "status": "PASS", "observed": "Status=Stopped, StartType=Disabled", "evidence": "RemoteRegistry"},
+    {"cis_id": "WIN-5.34", "status": "FAIL", "observed": "Status=Running, StartType=Manual", "evidence": "SSDPSRV"},
+    {"cis_id": "WIN-9.1.1", "status": "PASS", "observed": "Enabled=True", "evidence": "NetFirewallProfile Domain"},
+    {"cis_id": "WIN-9.2.1", "status": "PASS", "observed": "Enabled=True", "evidence": "NetFirewallProfile Private"},
+    {"cis_id": "WIN-9.3.1", "status": "PASS", "observed": "Enabled=True", "evidence": "NetFirewallProfile Public"},
+    {"cis_id": "WIN-18.4.4", "status": "FAIL", "observed": "SMB1=1", "evidence": "LanmanServer\\Parameters\\SMB1"},
+    {"cis_id": "WIN-18.9.59.3", "status": "PASS", "observed": "1", "evidence": "RDP-Tcp\\UserAuthentication"},
+    {"cis_id": "WIN-18.9.97.2", "status": "FAIL", "observed": "Not Configured", "evidence": "EnableScriptBlockLogging"},
+    {"cis_id": "WIN-17.2.1", "status": "PASS", "observed": "Success and Failure", "evidence": "auditpol Credential Validation"},
+    {"cis_id": "WIN-17.5.4", "status": "PASS", "observed": "Success and Failure", "evidence": "auditpol Logon"},
+    {"cis_id": "WIN-17.3.1", "status": "FAIL", "observed": "No Auditing", "evidence": "auditpol Process Creation"},
+    {"cis_id": "WIN-17.6.1", "status": "PASS", "observed": "Success and Failure", "evidence": "auditpol Audit Policy Change"},
+    {"cis_id": "WIN-18.9.45.1", "status": "PASS", "observed": "DisableRealtimeMonitoring=False", "evidence": "Get-MpPreference"}
+  ]
+}
